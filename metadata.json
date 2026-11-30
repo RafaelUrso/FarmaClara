@@ -1,0 +1,6 @@
+{
+  "name": "FarmaClara",
+  "description": "Ferramenta pública de consulta a registros sanitários e preços máximos de medicamentos baseada em dados abertos da ANVISA e CMED.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
