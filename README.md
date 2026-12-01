@@ -25,9 +25,8 @@ Consumidores, pacientes do Sistema Único de Saúde (SUS) e profissionais de far
 
 ## Acesso e entregáveis
 
-- **Aplicação publicada (Vercel):** [Inserir link funcional da Vercel]
+- **Aplicação publicada (Vercel):** [[Inserir link funcional da Vercel]](https://farma-clara.vercel.app/)
 - **Repositório GitHub:** https://github.com/RafaelUrso/FarmaClara
-- **Vídeo / Apresentação (até 5 min):** [Inserir link do vídeo ou apresentação, se aplicável]
 - **Página "Sobre os dados":** disponível diretamente na barra de navegação da aplicação, informando fontes, classificação de nível, data da última atualização, limitações e avisos legais de uso.
 
 ---
