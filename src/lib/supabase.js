@@ -1,6 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
 import { prepareSearchFields, normalizeText } from '../utils/search';
-import { buildLocalTestCatalog } from '../data/testCatalog';
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL?.trim() || '';
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim() || '';
@@ -73,66 +72,7 @@ function extractLatestDate(items) {
   return latest;
 }
 
-/**
- * Fetches public medication registry and CMED ceiling price records from Supabase
- * using read-only SELECT joins across `medicamentos`, `fabricantes`, and `precos_cmed`.
- *
- * When VITE_SUPABASE_URL / VITE_SUPABASE_ANON_KEY are not yet defined in `.env`,
- * loads the local test dataset with `is_dados_teste = true` so the interface
- * can be evaluated while clearly signaling test data mode.
- */
-export async function fetchCatalogoMedicamentos() {
-  if (!isSupabaseConfigured || !supabase) {
-    const localItems = buildLocalTestCatalog();
-    return {
-      items: localItems,
-      hasTestData: true,
-      latestPriceListDate: extractLatestDate(localItems),
-      sourceMode: 'local-test',
-    };
-  }
-
-  const { data, error } = await supabase
-    .from('medicamentos')
-    .select(
-      `
-      id,
-      nome_comercial,
-      principio_ativo,
-      principio_ativo_norm,
-      tipo,
-      numero_registro,
-      situacao_registro,
-      apresentacao,
-      classe_terapeutica,
-      fabricante_id,
-      fonte_dados,
-      data_atualizacao,
-      is_dados_teste,
-      fabricantes (
-        id,
-        nome,
-        cnpj
-      ),
-      precos_cmed (
-        id,
-        medicamento_id,
-        preco_fabrica,
-        preco_maximo_consumidor,
-        data_lista,
-        is_dados_teste
-      )
-    `
-    )
-    .order('nome_comercial', { ascending: true });
-
-  if (error) {
-    throw new Error(
-      `Não foi possível consultar a base de dados do Supabase: ${error.message}`
-    );
-  }
-
-  const rows = Array.isArray(data) ? data : [];
+function mapRelationalRows(rows) {
   let hasTestData = false;
 
   const items = rows.map((row) => {
@@ -178,6 +118,88 @@ export async function fetchCatalogoMedicamentos() {
     items,
     hasTestData,
     latestPriceListDate: extractLatestDate(items),
-    sourceMode: 'supabase',
   };
+}
+
+async function fetchOfflineFallback() {
+  const response = await fetch('/data/amostra.json', { cache: 'no-cache' });
+  if (!response.ok) {
+    throw new Error(
+      `Falha ao carregar o banco de contingência offline (HTTP ${response.status}).`
+    );
+  }
+  const rawRows = await response.json();
+  if (!Array.isArray(rawRows)) {
+    throw new Error('Formato inválido no arquivo de contingência offline.');
+  }
+
+  const mapped = mapRelationalRows(rawRows);
+  return {
+    ...mapped,
+    sourceMode: 'offline-fallback',
+  };
+}
+
+/**
+ * Fetches public medication registry and CMED ceiling price records from Supabase
+ * using read-only SELECT joins across `medicamentos`, `fabricantes`, and `precos_cmed`.
+ *
+ * Scenarios:
+ * A) Supabase connected with real data (`is_dados_teste = false` on all rows)
+ * B) Supabase connected with test data (any row with `is_dados_teste = true`)
+ * C) Missing env vars or Supabase connection failure -> automatic fallback to `/data/amostra.json`
+ */
+export async function fetchCatalogoMedicamentos() {
+  if (!isSupabaseConfigured || !supabase) {
+    return fetchOfflineFallback();
+  }
+
+  try {
+    const { data, error } = await supabase
+      .from('medicamentos')
+      .select(
+        `
+        id,
+        nome_comercial,
+        principio_ativo,
+        principio_ativo_norm,
+        tipo,
+        numero_registro,
+        situacao_registro,
+        apresentacao,
+        classe_terapeutica,
+        fabricante_id,
+        fonte_dados,
+        data_atualizacao,
+        is_dados_teste,
+        fabricantes (
+          id,
+          nome,
+          cnpj
+        ),
+        precos_cmed (
+          id,
+          medicamento_id,
+          preco_fabrica,
+          preco_maximo_consumidor,
+          data_lista,
+          is_dados_teste
+        )
+      `
+      )
+      .order('nome_comercial', { ascending: true });
+
+    if (error) {
+      return fetchOfflineFallback();
+    }
+
+    const rows = Array.isArray(data) ? data : [];
+    const mapped = mapRelationalRows(rows);
+    return {
+      ...mapped,
+      sourceMode: 'supabase',
+    };
+  } catch {
+    return fetchOfflineFallback();
+  }
 }

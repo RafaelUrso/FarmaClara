@@ -10,6 +10,7 @@ import { SafetyNotice } from './components/SafetyNotice';
 import { SearchSection } from './components/SearchSection';
 import { MedicationDetail } from './components/MedicationDetail';
 import { VerificationView } from './components/VerificationView';
+import { AboutDataView } from './components/AboutDataView';
 import { HealthLiteracySection } from './components/HealthLiteracySection';
 import { Footer } from './components/Footer';
 
@@ -32,7 +33,7 @@ export default function App() {
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
   const [hasTestData, setHasTestData] = useState<boolean>(false);
-  const [sourceMode, setSourceMode] = useState<'supabase' | 'local-test'>('supabase');
+  const [sourceMode, setSourceMode] = useState<'supabase' | 'offline-fallback'>('supabase');
   const [latestPriceListDate, setLatestPriceListDate] = useState<string | null>(null);
 
   const [query, setQuery] = useState<string>('');
@@ -145,15 +146,16 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
-  const handleJumpToSection = useCallback((sectionId: string) => {
-    if (sectionId === 'alfabetizacao-saude') {
-      setActiveView('consulta');
-      window.setTimeout(() => {
-        document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
-      }, 60);
-      return;
-    }
-    document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+  const handleOpenSobreDados = useCallback(() => {
+    setActiveView('sobre');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const handleJumpToTipos = useCallback(() => {
+    setActiveView('consulta');
+    window.setTimeout(() => {
+      document.getElementById('alfabetizacao-saude')?.scrollIntoView({ behavior: 'smooth' });
+    }, 60);
   }, []);
 
   return (
@@ -169,7 +171,8 @@ export default function App() {
         activeView={activeView}
         onNavigateConsulta={handleNavigateConsulta}
         onOpenVerificador={handleOpenVerificador}
-        onJumpToSection={handleJumpToSection}
+        onOpenSobreDados={handleOpenSobreDados}
+        onJumpToTipos={handleJumpToTipos}
         checklistCount={checklistItems.length}
         duplicationCount={duplicidades.length}
       />
@@ -177,6 +180,8 @@ export default function App() {
       <SafetyNotice
         hasTestData={hasTestData}
         sourceMode={sourceMode}
+        latestPriceListDate={latestPriceListDate}
+        isLoading={isLoading}
         duplicidades={duplicidades}
         onRetryConnection={loadCatalog}
         onOpenVerificador={handleOpenVerificador}
@@ -205,6 +210,13 @@ export default function App() {
             onRemoveItem={handleRemoveChecklistItem}
             onClearAll={handleClearChecklist}
           />
+        ) : activeView === 'sobre' ? (
+          <AboutDataView
+            latestPriceListDate={latestPriceListDate}
+            sourceMode={sourceMode}
+            totalCatalogCount={catalog.length}
+            onBack={handleNavigateConsulta}
+          />
         ) : (
           <div className="space-y-10">
             <SearchSection
@@ -228,7 +240,7 @@ export default function App() {
 
       <Footer
         latestPriceListDate={latestPriceListDate}
-        totalCatalogCount={catalog.length}
+        onOpenSobreDados={handleOpenSobreDados}
       />
     </div>
   );

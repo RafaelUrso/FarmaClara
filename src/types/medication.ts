@@ -53,5 +53,5 @@ export interface CatalogLoadResult {
   items: Medicamento[];
   hasTestData: boolean;
   latestPriceListDate: string | null;
-  sourceMode: 'supabase' | 'local-test';
+  sourceMode: 'supabase' | 'offline-fallback';
 }

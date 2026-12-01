@@ -1,0 +1,452 @@
+[
+  {
+    "id": "los-ref-01",
+    "nome_comercial": "Cozaar",
+    "principio_ativo": "Losartana Potássica",
+    "principio_ativo_norm": "losartana potassica",
+    "tipo": "Referência",
+    "numero_registro": "1002900070016",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "50 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Anti-hipertensivos — Antagonistas da Angiotensina II",
+    "fabricante_id": 1,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 1,
+      "nome": "Organon Farmacêutica Ltda.",
+      "cnpj": "45987013000134"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-los-ref-01",
+        "medicamento_id": "los-ref-01",
+        "preco_fabrica": 52.2,
+        "preco_maximo_consumidor": 90.2,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "los-sim-02",
+    "nome_comercial": "Aradois",
+    "principio_ativo": "Losartana Potássica",
+    "principio_ativo_norm": "losartana potassica",
+    "tipo": "Similar",
+    "numero_registro": "1011801510035",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "50 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Anti-hipertensivos — Antagonistas da Angiotensina II",
+    "fabricante_id": 2,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 2,
+      "nome": "Biolab Sanus Farmacêutica Ltda.",
+      "cnpj": "49475833000106"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-los-sim-02",
+        "medicamento_id": "los-sim-02",
+        "preco_fabrica": 27.94,
+        "preco_maximo_consumidor": 48.28,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "los-gen-03",
+    "nome_comercial": "Losartana Potássica",
+    "principio_ativo": "Losartana Potássica",
+    "principio_ativo_norm": "losartana potassica",
+    "tipo": "Genérico",
+    "numero_registro": "1023508920042",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "50 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Anti-hipertensivos — Antagonistas da Angiotensina II",
+    "fabricante_id": 3,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 3,
+      "nome": "EMS S/A",
+      "cnpj": "57507378000365"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-los-gen-03",
+        "medicamento_id": "los-gen-03",
+        "preco_fabrica": 9.73,
+        "preco_maximo_consumidor": 16.81,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "met-ref-04",
+    "nome_comercial": "Glifage",
+    "principio_ativo": "Cloridrato de Metformina",
+    "principio_ativo_norm": "cloridrato de metformina",
+    "tipo": "Referência",
+    "numero_registro": "1008900970151",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "850 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Antidiabéticos Orais — Biguanidas",
+    "fabricante_id": 4,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 4,
+      "nome": "Merck S/A",
+      "cnpj": "33069212000184"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-met-ref-04",
+        "medicamento_id": "met-ref-04",
+        "preco_fabrica": 25.48,
+        "preco_maximo_consumidor": 44.03,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "met-sim-05",
+    "nome_comercial": "Dimefor",
+    "principio_ativo": "Cloridrato de Metformina",
+    "principio_ativo_norm": "cloridrato de metformina",
+    "tipo": "Similar",
+    "numero_registro": "1011801460054",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "850 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Antidiabéticos Orais — Biguanidas",
+    "fabricante_id": 2,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 2,
+      "nome": "Biolab Sanus Farmacêutica Ltda.",
+      "cnpj": "49475833000106"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-met-sim-05",
+        "medicamento_id": "met-sim-05",
+        "preco_fabrica": 15.82,
+        "preco_maximo_consumidor": 27.34,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "met-gen-06",
+    "nome_comercial": "Cloridrato de Metformina",
+    "principio_ativo": "Cloridrato de Metformina",
+    "principio_ativo_norm": "cloridrato de metformina",
+    "tipo": "Genérico",
+    "numero_registro": "1256801830046",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "850 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Antidiabéticos Orais — Biguanidas",
+    "fabricante_id": 5,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 5,
+      "nome": "Prati-Donaduzzi & Cia Ltda.",
+      "cnpj": "73856593000166"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-met-gen-06",
+        "medicamento_id": "met-gen-06",
+        "preco_fabrica": 12.36,
+        "preco_maximo_consumidor": 21.36,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "ome-ref-07",
+    "nome_comercial": "Losec MUPS",
+    "principio_ativo": "Omeprazol",
+    "principio_ativo_norm": "omeprazol",
+    "tipo": "Referência",
+    "numero_registro": "1161800760058",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "20 mg — Comprimido Revestido de Liberação Retardada — Caixa com 28 comprimidos",
+    "classe_terapeutica": "Antiulcerosos — Inibidores da Bomba de Prótons",
+    "fabricante_id": 6,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 6,
+      "nome": "AstraZeneca do Brasil Ltda.",
+      "cnpj": "60318797000100"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-ome-ref-07",
+        "medicamento_id": "ome-ref-07",
+        "preco_fabrica": 93.14,
+        "preco_maximo_consumidor": 160.95,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "ome-sim-08",
+    "nome_comercial": "Peprazol",
+    "principio_ativo": "Omeprazol",
+    "principio_ativo_norm": "omeprazol",
+    "tipo": "Similar",
+    "numero_registro": "1003300680114",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "20 mg — Cápsula Dura de Liberação Retardada — Caixa com 28 cápsulas",
+    "classe_terapeutica": "Antiulcerosos — Inibidores da Bomba de Prótons",
+    "fabricante_id": 7,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 7,
+      "nome": "Libbs Farmacêutica Ltda.",
+      "cnpj": "61230314000175"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-ome-sim-08",
+        "medicamento_id": "ome-sim-08",
+        "preco_fabrica": 32.33,
+        "preco_maximo_consumidor": 55.87,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "ome-gen-09",
+    "nome_comercial": "Omeprazol",
+    "principio_ativo": "Omeprazol",
+    "principio_ativo_norm": "omeprazol",
+    "tipo": "Genérico",
+    "numero_registro": "1004309180031",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "20 mg — Cápsula Dura de Liberação Retardada — Caixa com 28 cápsulas",
+    "classe_terapeutica": "Antiulcerosos — Inibidores da Bomba de Prótons",
+    "fabricante_id": 8,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 8,
+      "nome": "Eurofarma Laboratórios S.A.",
+      "cnpj": "61190096000192"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-ome-gen-09",
+        "medicamento_id": "ome-gen-09",
+        "preco_fabrica": 16.24,
+        "preco_maximo_consumidor": 28.06,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "dip-ref-10",
+    "nome_comercial": "Novalgina",
+    "principio_ativo": "Dipirona Monoidratada",
+    "principio_ativo_norm": "dipirona monoidratada",
+    "tipo": "Referência",
+    "numero_registro": "1130000580174",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "500 mg/mL — Solução Oral (Gotas) — Frasco gotejador com 20 mL",
+    "classe_terapeutica": "Analgésicos Não Narcóticos e Antipiréticos",
+    "fabricante_id": 9,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 9,
+      "nome": "Sanofi Medley Farmacêutica Ltda.",
+      "cnpj": "10588595000797"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-dip-ref-10",
+        "medicamento_id": "dip-ref-10",
+        "preco_fabrica": 19.48,
+        "preco_maximo_consumidor": 33.66,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "dip-sim-11",
+    "nome_comercial": "Anador",
+    "principio_ativo": "Dipirona Monoidratada",
+    "principio_ativo_norm": "dipirona monoidratada",
+    "tipo": "Similar",
+    "numero_registro": "1832602980071",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "500 mg/mL — Solução Oral (Gotas) — Frasco gotejador com 20 mL",
+    "classe_terapeutica": "Analgésicos Não Narcóticos e Antipiréticos",
+    "fabricante_id": 9,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 9,
+      "nome": "Sanofi Medley Farmacêutica Ltda.",
+      "cnpj": "10588595000797"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-dip-sim-11",
+        "medicamento_id": "dip-sim-11",
+        "preco_fabrica": 16.21,
+        "preco_maximo_consumidor": 28.01,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "dip-gen-12",
+    "nome_comercial": "Dipirona Monoidratada",
+    "principio_ativo": "Dipirona Monoidratada",
+    "principio_ativo_norm": "dipirona monoidratada",
+    "tipo": "Genérico",
+    "numero_registro": "1256800150059",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "500 mg/mL — Solução Oral (Gotas) — Frasco gotejador com 20 mL",
+    "classe_terapeutica": "Analgésicos Não Narcóticos e Antipiréticos",
+    "fabricante_id": 5,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 5,
+      "nome": "Prati-Donaduzzi & Cia Ltda.",
+      "cnpj": "73856593000166"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-dip-gen-12",
+        "medicamento_id": "dip-gen-12",
+        "preco_fabrica": 3.21,
+        "preco_maximo_consumidor": 5.55,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "sin-ref-13",
+    "nome_comercial": "Zocor",
+    "principio_ativo": "Sinvastatina",
+    "principio_ativo_norm": "sinvastatina",
+    "tipo": "Referência",
+    "numero_registro": "1002900020146",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "20 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Hipolipemiantes — Estatinas",
+    "fabricante_id": 1,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 1,
+      "nome": "Organon Farmacêutica Ltda.",
+      "cnpj": "45987013000134"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-sin-ref-13",
+        "medicamento_id": "sin-ref-13",
+        "preco_fabrica": 132.0,
+        "preco_maximo_consumidor": 228.1,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "sin-sim-14",
+    "nome_comercial": "Vaslip",
+    "principio_ativo": "Sinvastatina",
+    "principio_ativo_norm": "sinvastatina",
+    "tipo": "Similar",
+    "numero_registro": "1011801570029",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "20 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Hipolipemiantes — Estatinas",
+    "fabricante_id": 2,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 2,
+      "nome": "Biolab Sanus Farmacêutica Ltda.",
+      "cnpj": "49475833000106"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-sin-sim-14",
+        "medicamento_id": "sin-sim-14",
+        "preco_fabrica": 35.68,
+        "preco_maximo_consumidor": 61.66,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  },
+  {
+    "id": "sin-gen-15",
+    "nome_comercial": "Sinvastatina",
+    "principio_ativo": "Sinvastatina",
+    "principio_ativo_norm": "sinvastatina",
+    "tipo": "Genérico",
+    "numero_registro": "1004307640089",
+    "situacao_registro": "Registro Válido / Ativo",
+    "apresentacao": "20 mg — Comprimido Revestido — Caixa com 30 comprimidos",
+    "classe_terapeutica": "Hipolipemiantes — Estatinas",
+    "fabricante_id": 8,
+    "fonte_dados": "ANVISA / CMED",
+    "data_atualizacao": "2026-11-09",
+    "is_dados_teste": false,
+    "fabricantes": {
+      "id": 8,
+      "nome": "Eurofarma Laboratórios S.A.",
+      "cnpj": "61190096000192"
+    },
+    "precos_cmed": [
+      {
+        "id": "preco-sin-gen-15",
+        "medicamento_id": "sin-gen-15",
+        "preco_fabrica": 11.27,
+        "preco_maximo_consumidor": 19.47,
+        "data_lista": "2026-11-09",
+        "is_dados_teste": false
+      }
+    ]
+  }
+]
